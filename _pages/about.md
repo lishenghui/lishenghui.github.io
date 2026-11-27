@@ -38,7 +38,7 @@ redirect_from:
 </section>
 
 <section id="research" aria-labelledby="research-title">
-  <div class="section-heading"><h2 id="research-title">Selected Research</h2><a href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a></div>
+  <div class="section-heading"><h2 id="research-title">Selected Publications</h2><a href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a></div>
   {% for paper in site.data.research %}{% include research-item.html %}{% endfor %}
 </section>
 
