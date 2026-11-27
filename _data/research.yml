@@ -5,6 +5,7 @@
   alt: "FraQ framework with local LoRA adapters and server-side coordinate-space recompression"
   venue_full: "20th Conference of the European Chapter of the Association for Computational Linguistics (EACL), 2027"
   paper: "https://arxiv.org/abs/2608.03605"
+  code: "https://github.com/lishenghui/fraq"
   project: "/fraq/"
 
 - title: "LoRA on a Budget: Function-Aware Post-Hoc Compression for Adapter Fleets"
