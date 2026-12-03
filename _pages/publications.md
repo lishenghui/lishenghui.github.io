@@ -16,6 +16,7 @@ excerpt: "Research publications by Shenghui Li on efficient AI, low-rank adaptat
 
 ## Journal articles
 
+- [Synergizing foundation models and federated learning: efficiency, adaptability, and trustworthiness](https://link.springer.com/article/10.1007/s10462-026-11741-0), **Shenghui Li**, Fanghua Ye, Meng Fang, Jiaxu Zhao, Yun-Hin Chan, Edith C. H. Ngai, Thiemo Voigt, Artificial Intelligence Review, 2026
 - [An Experimental Study of Byzantine-Robust Aggregation Schemes in Federated Learning](https://ieeexplore.ieee.org/abstract/document/10018261), **Shenghui Li**, Edith C. H. Ngai, Thiemo Voigt, IEEE Transactions on Big Data (TBD), 2023
 - [Byzantine-Robust Aggregation in Federated Learning Empowered Industrial IoT](https://ieeexplore.ieee.org/abstract/document/9614992), **Shenghui Li**, Edith C. H. Ngai, Thiemo Voigt, IEEE Transactions on Industrial Informatics (TII), 2023
 - [Auto-weighted robust federated learning with corrupted data sources](https://dl.acm.org/doi/full/10.1145/3517821), **Shenghui Li**, Edith C. H. Ngai, Fanghua
